@@ -2,7 +2,7 @@ Here are Cutouts of ALL Guitar Hero and Rock Band Games to use with OBS Studio
 
 Cutouts Include:
 
-(Xbox 360)
+(Xbox 360 & PlayStation 3)
 - Guitar Hero 2
 - Guitar Hero Encore: Rocks the 80's
 - Guitar Hero 3
@@ -20,6 +20,7 @@ Cutouts Include:
 - Rock Band 3
 
 (Others)
+- Stage Tour
 - Rock Band 4
 - Fortnite Festival
 - Clone Hero
